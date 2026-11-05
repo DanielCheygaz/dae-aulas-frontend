@@ -1,6 +1,6 @@
 <template>
   <div>
-    <h1>Login FOrm</h1>
+    <h1>Login Form</h1>
     <form @submit.prevent="login">
       <div>Username: <input v-model="loginFormData.username" /></div>
       <div>Password: <input v-model="loginFormData.password" /></div>
