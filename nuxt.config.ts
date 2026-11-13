@@ -5,6 +5,8 @@ export default defineNuxtConfig({
       apiBase: 'http://localhost:8080/academics/api'
     }
   },
+
   compatibilityDate: '2025-07-15',
-  devtools: { enabled: true }
+  devtools: { enabled: true },
+  modules: ['@pinia/nuxt']
 })
